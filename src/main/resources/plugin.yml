@@ -1,0 +1,7 @@
+name: InfiniumSMP-Remastered
+version: '1.0-SNAPSHOT'
+main: io.github.adullstar.infinium.InfiniumSMP
+api-version: '1.21'
+load: POSTWORLD
+authors: [ adullstar ]
+description: A recreation of the server 'Infinium SMP'
